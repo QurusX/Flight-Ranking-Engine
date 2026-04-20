@@ -40,5 +40,5 @@ The production cycle includes our 4 high-performing models and the final ensembl
 3.  **Generate results:** Execute the final blending script in `notebooks/02_production/05_Final_Ensemble_Blending.ipynb`.
 
 ---
-**Developed by [Nikolay Alymov (QurusX)](https://fl.ru/users/qurusx/)**
+**Developed by [Nikolay Alymov](https://t.me/nickalymov)**
 *Expertise in AI Automation, RecSys, and Enterprise Machine Learning.*
